@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">RA1_ACT3_JoelDiez</string>
+    <string name="exercici_11">Exercici 11</string>
+    <string name="exercici_12">Exercici 12</string>
+    <string name="exercici_13">Exercici 13</string>
+    <string name="exercici_14">Exercici 14</string>
+    <string name="button">Botó</string>
+    <string name="volver">Tornar</string>
+    <string name="dibuix_amb_gridlayout">Dibuix amb GridLayout</string>
+    <string name="dibuix_amb_tablelayout">Dibuix amb TableLayout</string>
+    <string name="dibuix_amb_linearlayout">Dibuix amb LinearLayout</string>
+    <string name="_7">7</string>
+    <string name="_5">5</string>
+    <string name="c">C</string>
+    <string name="_0">0</string>
+    <string name="_1">1</string>
+    <string name="_2">2</string>
+    <string name="x">x</string>
+    <string name="_6">6</string>
+    <string name="_3">3</string>
+    <string name="_equal">=</string>
+    <string name="_sum">+</string>
+    <string name="_8">8</string>
+    <string name="_4">4</string>
+    <string name="_minus">-</string>
+    <string name="_9">9</string>
+    <string name="_divide">/</string>
+</resources>
